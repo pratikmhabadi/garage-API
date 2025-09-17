@@ -19,6 +19,12 @@ public class MyController {
 
     //------------GetMappings-------------------------
     // get vehicle by ID
+
+    /***
+     *
+     * @param vehicleId
+     * @return
+     */
     @GetMapping("/vehicle/{vehicleId}")
     public Vehicle getVehicle(@PathVariable String vehicleId) {
         return this.vehicleService.getVehicle(Integer.parseInt(vehicleId));
